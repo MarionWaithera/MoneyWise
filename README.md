@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./moneywise-banner.png" alt="MoneyWise Project Banner" width="100%">
+  <img src="./MoneyWise_MoneyWise%20Finance%20App%20Banner.png" alt="MoneyWise Project Banner" width="100%">
 </p>
 # MoneyWise
 ### A Personal Finance Management Application
