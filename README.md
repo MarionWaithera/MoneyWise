@@ -1,32 +1,36 @@
-# MoneyWise (Flutter starter project)
+# MoneyWise
+### A Personal Finance Management Application
 
-An offline-first personal money manager using Kenyan Shillings (KSh), emerald green and white.
+## About the Project
 
-## Included in this first version
-- Dashboard with total balance, all-time income and expenses
-- Current-month income and expense totals
-- Add income and expenses with categories and dates
-- Transaction history; swipe a transaction left to delete it
-- Basic spending-by-category insights
-- Local persistence using `shared_preferences` (no account or internet required for normal use)
+MoneyWise is an original software project conceived and developed by me, Marion Waithera, with the aim of making personal financial management easier, smarter and more accessible.
 
-## Run on Windows
-1. Install Flutter SDK and Android Studio / Android SDK.
-2. Extract this project folder.
-3. Open a terminal in this folder.
-4. Run:
-   ```bash
-   flutter pub get
-   flutter doctor
-   flutter devices
-   ```
-5. Connect an Android phone with USB debugging enabled, then run:
-   ```bash
-   flutter run
-   ```
+The idea behind MoneyWise came from recognizing the importance of understanding how money is earned, spent, saved and managed. I wanted to create an application that brings essential financial management tools together in one place, allowing users to take better control of their finances.
 
-## Notes
-- This is the first working MVP, not yet a Play Store release.
-- Data is stored locally on the device. Uninstalling the app or clearing its data can erase transactions. Add backup/export before relying on it for important records.
-- No ads are included yet. AdMob should be added only after testing the app and preparing a privacy policy and store listing.
-- No bank/M-Pesa account connection is implemented. Transactions are entered manually.
+I initiated the project, developed its concept, planned its functionality, designed its interface and led the development of its features.
+
+## Key Features
+
+- **Income and Expense Tracking:** Record and monitor financial transactions.
+- **Budget Management:** Create budgets, monitor spending and track remaining balances.
+- **Savings Management:** Set savings goals, make deposits and track progress.
+- **Recurring Expenses:** Manage regular financial commitments.
+- **Financial Insights:** Understand spending patterns and financial activities.
+- **Multiple Currency Support:** Manage finances using different currencies.
+- **Offline Functionality:** Access essential financial features without requiring a constant internet connection.
+
+## Project Vision
+
+My vision for MoneyWise is to develop a reliable and user-friendly financial management solution that empowers individuals to make informed financial decisions, develop better saving habits and achieve their financial goals.
+
+## Project Creator
+
+**Marion Waithera**
+
+Creator | Project Originator | Developer
+
+GitHub: https://github.com/MarionWaithera
+
+MoneyWise represents my initiative, creativity, problem-solving abilities and growing journey in software development.
+
+*This project is under continuous development, with plans for further improvements and additional features.*
