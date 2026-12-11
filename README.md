@@ -3,12 +3,12 @@
 </p>
 
 
-MoneyWise
+Moneywise
 
 
 A Personal Finance Management Application
 
-About the Project
+ABOUT THE PPROJECT
 
 MoneyWise is an original software project conceived and developed by me, Marion Waithera, with the aim of making personal financial management easier, smarter and more accessible.
 
@@ -16,7 +16,7 @@ The idea behind MoneyWise came from recognizing the importance of understanding 
 
 I initiated the project, developed its concept, planned its functionality, designed its interface and led the development of its features.
 
-Key Features
+KEY FEATURES
 
 - Income and Expense Tracking:** Record and monitor financial transactions.
 - Budget Management:** Create budgets, monitor spending and track remaining balances.
@@ -26,7 +26,7 @@ Key Features
 - Multiple Currency Support:** Manage finances using different currencies.
 - Offline Functionality:** Access essential financial features without requiring a constant internet connection.
 
-Project Vision
+PROJECT VISION
 
 My vision for MoneyWise is to develop a reliable and user-friendly financial management solution that empowers individuals to make informed financial decisions, develop better saving habits and achieve their financial goals.
 
@@ -38,7 +38,7 @@ Want to try MoneyWise on your Android phone?
 
 [View all MoneyWise releases](https://github.com/MarionWaithera/MoneyWise/releases)
 
-Project Creator
+PROJECT CREATOR
 
 Marion Waithera
 
