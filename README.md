@@ -1,6 +1,14 @@
 <p align="center">
   <img src="./MoneyWise%20Finance%20App%20Banner.png" alt="MoneyWise Finance App Banner" width="40%">
 </p>
+
+# MoneyWise – Personal Finance Management App
+
+MoneyWise is a personal finance application designed to help individuals take control of their finances through smarter financial planning and management.
+
+The application provides tools for tracking income and expenses, managing budgets, setting savings goals, monitoring recurring expenses, and gaining insights into spending habits.
+
+My goal in creating MoneyWise is to make personal financial management simpler, more accessible, and more effective.
 # MoneyWise
 ### A Personal Finance Management Application
 
