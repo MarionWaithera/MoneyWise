@@ -1,0 +1,30 @@
+name: moneywise
+description: An offline-first personal money manager for Kenyan Shillings.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mobile_ads: ^9.2.0
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/moneywise_icon.png"
+  adaptive_icon_background: "#087F5B"
+  adaptive_icon_foreground: "assets/images/moneywise_icon.png"
