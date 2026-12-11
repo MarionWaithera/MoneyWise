@@ -8,7 +8,7 @@ Moneywise
 
 A Personal Finance Management Application
 
-ABOUT THE PPROJECT
+ABOUT THE PROJECT
 
 MoneyWise is an original software project conceived and developed by me, Marion Waithera, with the aim of making personal financial management easier, smarter and more accessible.
 
