@@ -1,6 +1,8 @@
 <p align="center">
   <img src="./MoneyWise%20Finance%20App%20Banner.png" alt="MoneyWise Finance App Banner" width="40%">
 </p>
+
+
 MoneyWise
 
 
