@@ -1,2 +1,3 @@
 *.dart linguist-detectable=false
 *.kt linguist-detectable=false
+# Exclude source files from GitHub language statistics
